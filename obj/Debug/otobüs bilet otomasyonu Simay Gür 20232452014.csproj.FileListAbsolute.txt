@@ -1,0 +1,19 @@
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\bin\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.exe.config
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\bin\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.exe
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\bin\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.pdb
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.Form1.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.Properties.Resources.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.csproj.GenerateResource.cache
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.exe
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.pdb
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.Form2.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.kayitOl.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.Form4.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.firmakayitol.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.Form6.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.FirmaPanel.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.Form8.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs_bilet_otomasyonu_Simay_Gür_20232452014.Form9.resources
+C:\Users\DELL\source\repos\otobüs bilet otomasyonu Simay Gür 20232452014\obj\Debug\otobüs bilet otomasyonu Simay Gür 20232452014.exe.config
